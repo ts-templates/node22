@@ -4,7 +4,7 @@
   "description": "Template for TypeScript project using Node.js v22",
   "private": true,
   "scripts": {
-    "lint:secrets": "bash -o pipefail -c 'git ls-files -z --cached --deduplicate | xargs -0 secretlint --no-glob --no-gitignore --'",
+    "lint:secrets": "secretlint \"**/*\"",
     "start": "tsx src/main.ts",
     "test": "glob -c 'node --test --require tsx/cjs' 'src/**/*.test.ts'"
   },
