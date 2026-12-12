@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@tsconfig/bases": "1.0.23",
-    "@types/node": "22.19.3",
+    "@types/node": "22.19.21",
     "glob": "12.0.0",
     "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0",
