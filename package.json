@@ -19,7 +19,7 @@
     "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0",
     "tsx": "4.22.4",
-    "typescript": "6.0.3"
+    "typescript": "7.0.2"
   },
   "license": "MIT"
 }
