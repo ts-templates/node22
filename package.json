@@ -9,6 +9,7 @@
     "start": "tsx src/main.ts",
     "test": "glob -c 'node --test --require tsx/cjs' 'src/**/*.test.ts'"
   },
+  "packageManager": "npm@11.21.3",
   "engines": {
     "node": "22.19.0"
   },
