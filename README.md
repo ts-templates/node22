@@ -19,3 +19,14 @@ Template for TypeScript project using Node.js v22
     - `@ts-templates/node22` => your package name
     - `Template for TypeScript project using Node.js v22` => your package description
 3. Implement `src/main.ts`
+
+## Local development
+
+Use Corepack to run the npm version pinned in `package.json`. CI uses [setup-npm](https://github.com/munierujp/setup-npm) to install the same version.
+
+```sh
+nvm install
+nvm use
+corepack npm ci
+corepack npm test
+```
