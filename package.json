@@ -19,7 +19,7 @@
     "glob": "12.0.0",
     "lockfile-lint": "5.1.1",
     "secretlint": "14.1.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3"
   },
   "license": "MIT"
