@@ -9,9 +9,25 @@
     "start": "tsx src/main.ts",
     "test": "glob -c 'node --test --require tsx/cjs' 'src/**/*.test.ts'"
   },
-  "packageManager": "npm@11.21.3",
+  "packageManager": "npm@12.2.3",
   "engines": {
-    "node": "22.19.0"
+    "node": "22.24.0"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=22.24.0 <23",
+      "onFail": "error"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12.2.3 <13",
+      "onFail": "error"
+    }
+  },
+  "allowScripts": {
+    "esbuild": false,
+    "fsevents": false
   },
   "devDependencies": {
     "@tsconfig/bases": "1.0.31",

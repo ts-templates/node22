@@ -30,3 +30,5 @@ nvm use
 corepack npm ci
 corepack npm test
 ```
+
+Install scripts for dependencies require an explicit decision in `package.json` under `allowScripts`. Run `corepack npm install-scripts ls` to review pending scripts. Deny unnecessary scripts and approve only reviewed, exact package versions.
