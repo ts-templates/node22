@@ -9,19 +9,19 @@
     "start": "tsx src/main.ts",
     "test": "glob -c 'node --test --require tsx/cjs' 'src/**/*.test.ts'"
   },
-  "packageManager": "npm@12.2.3",
+  "packageManager": "npm@11.21.3",
   "engines": {
-    "node": "22.24.0"
+    "node": "22.20.0"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": ">=22.24.0 <23",
+      "version": ">=22.20.0 <23",
       "onFail": "error"
     },
     "packageManager": {
       "name": "npm",
-      "version": ">=12.2.3 <13",
+      "version": ">=11.21.3 <12",
       "onFail": "error"
     }
   },
@@ -31,7 +31,7 @@
   },
   "devDependencies": {
     "@tsconfig/bases": "1.0.31",
-    "@types/node": "22.19.3",
+    "@types/node": "22.20.8",
     "glob": "12.0.0",
     "lockfile-lint": "5.1.1",
     "secretlint": "15.1.0",
